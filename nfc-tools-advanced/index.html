@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How NFC Tools Advanced handles NFC tag data, on-device history, exports, and Google Play purchases.">
+  <link rel="canonical" href="https://nrahmatd.github.io/app-privacy-policy/nfc-tools-advanced/">
+  <title>NFC Tools Advanced Privacy Policy | Kebijakan Privasi</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f0f3ef;
+      --surface: #fff;
+      --ink: #16231d;
+      --secondary: #40564a;
+      --link: #12583f;
+      --line: #cbd9cf;
+      --highlight: #d3efdf;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #111b15;
+        --surface: #18251e;
+        --ink: #e5f1e8;
+        --secondary: #b8c9bf;
+        --link: #a2dfb8;
+        --line: #405849;
+        --highlight: #244532;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font: 1rem/1.65 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+
+    main {
+      width: min(100% - 2rem, 48rem);
+      margin: clamp(1rem, 5vw, 3rem) auto;
+    }
+
+    header, section {
+      padding: clamp(1.125rem, 4vw, 2.25rem);
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+    }
+
+    header { background: var(--highlight); }
+    section { margin-top: 1rem; background: var(--surface); }
+    section:target { border-color: var(--link); }
+    h1, h2, h3 { margin: 0; line-height: 1.2; }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.75rem); }
+    h2 { font-size: 1.45rem; }
+    h3 { margin-top: 1.65rem; font-size: 1.125rem; }
+    p { margin: 0.65rem 0 0; }
+    a { color: var(--link); text-underline-offset: 0.16em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    nav { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; margin-top: 1rem; }
+    nav a { display: inline-flex; align-items: center; min-height: 44px; }
+    .date { color: var(--secondary); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>NFC Tools Advanced Privacy Policy</h1>
+      <p>History Rahmat Codelabs · <code>com.codelabs.nfctools</code></p>
+      <nav aria-label="Policy language">
+        <a href="#english" lang="en">English</a>
+        <a href="#indonesia" lang="id">Bahasa Indonesia</a>
+      </nav>
+    </header>
+
+    <section id="english" aria-labelledby="heading-en" tabindex="-1">
+      <h2 id="heading-en">Privacy policy</h2>
+      <p class="date">Effective <time datetime="2026-12-08">December 8, 2026</time></p>
+
+      <h3>NFC access and tag contents</h3>
+      <p>NFC Tools Advanced uses Android’s NFC permission when you start a tag read or write with the app open. It reads supported NDEF records and tag details such as technology and capacity on your device. Discovered text and URLs stay in the current result and are displayed as text. When you confirm a write, the app sends the text or URL you selected to the nearby tag. Anyone who can read that tag may be able to see what you wrote. NFC operations work offline and require no app account.</p>
+      <p>The app does not transmit tag contents or saved templates to the developer. It has no ads or separate analytics or crash-reporting service.</p>
+
+      <h3>On-device history, retention, and deletion</h3>
+      <p>Android’s app-private storage holds your settings, saved templates, and recent activity. Tag history stores summary information such as time, size, record count, or write result. Saved templates contain the names and text or URLs you entered. Write sessions keep their names and outcome counts. The app retains up to 200 tag summaries, 100 write sessions, and 100 templates.</p>
+      <p>Use <strong>History → Clear history</strong> to delete tag summaries and write sessions. Delete templates individually from History. Clearing app storage in Android Settings or uninstalling removes the app’s on-device records. This leaves data already written to physical tags or saved to exported files in those locations.</p>
+
+      <h3>Exporting files</h3>
+      <p>When you request a JSON export, the app writes tag summaries, saved templates, and write-session summaries to the location you select in Android’s document picker. The export excludes payloads from scanned tags and purchase records. A cloud storage provider or recipient you choose may receive the contents. Delete exported files separately from the selected location.</p>
+
+      <h3>Google Play purchases</h3>
+      <p>Where Google Play Billing is enabled, Pro Lifetime is an optional one-time purchase. Google Play handles checkout and payment details. The app processes product and purchase information, including purchase status and tokens, to verify, acknowledge, and restore purchases. It keeps local entitlement and acknowledgment records in app-private storage. Clearing app storage or uninstalling removes those local records. Google Play may process account, purchase, and device information to provide and secure billing, and retains its own transaction records. The app does not receive your payment card details. <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a></p>
+
+      <h3>Policy website and contact</h3>
+      <p>GitHub Pages hosts this policy and may process request information. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a></p>
+      <p>For privacy questions, contact History Rahmat Codelabs at <a href="mailto:nrahmatd@gmail.com">nrahmatd@gmail.com</a>. We use the information you send to respond to your request.</p>
+    </section>
+
+    <section id="indonesia" lang="id" aria-labelledby="heading-id" tabindex="-1">
+      <h2 id="heading-id">Kebijakan privasi</h2>
+      <p class="date">Berlaku sejak <time datetime="2026-12-08">8 Desember 2026</time></p>
+
+      <h3>Akses NFC dan isi tag</h3>
+      <p>NFC Tools Advanced menggunakan izin NFC Android saat Anda mulai membaca atau menulis tag dengan aplikasi terbuka. Aplikasi membaca record NDEF yang didukung serta informasi tag seperti teknologi dan kapasitas di perangkat Anda. Teks dan URL yang terbaca ditampilkan sebagai teks pada hasil saat itu. Saat Anda mengonfirmasi penulisan, aplikasi mengirim teks atau URL pilihan Anda ke tag di dekat perangkat. Siapa pun yang dapat membaca tag tersebut mungkin dapat melihat isi yang Anda tulis. Operasi NFC berjalan secara offline tanpa akun aplikasi.</p>
+      <p>Aplikasi tidak mengirim isi tag atau templat tersimpan kepada pengembang. Aplikasi tidak memuat iklan, layanan analitik, atau layanan pelaporan gangguan terpisah.</p>
+
+      <h3>Riwayat di perangkat, penyimpanan, dan penghapusan</h3>
+      <p>Pengaturan, templat, dan aktivitas terbaru disimpan di penyimpanan privat aplikasi pada Android. Riwayat tag berisi ringkasan seperti waktu, ukuran, jumlah record, atau hasil penulisan. Templat menyimpan nama dan teks atau URL yang Anda masukkan. Sesi penulisan menyimpan nama dan jumlah berdasarkan hasil. Aplikasi menyimpan hingga 200 ringkasan tag, 100 sesi penulisan, dan 100 templat.</p>
+      <p>Gunakan <strong>Riwayat → Hapus riwayat</strong> untuk menghapus ringkasan tag dan sesi penulisan. Templat dapat dihapus satu per satu dari Riwayat. Menghapus penyimpanan aplikasi melalui Pengaturan Android atau menghapus instalasi akan menghapus data aplikasi di perangkat. Data yang telah ditulis ke tag fisik atau disimpan dalam file ekspor tetap tersimpan di lokasi tersebut.</p>
+
+      <h3>Ekspor file</h3>
+      <p>Saat Anda meminta ekspor JSON, aplikasi menulis ringkasan tag, templat tersimpan, dan ringkasan sesi penulisan ke lokasi pilihan Anda di pemilih dokumen Android. Ekspor tidak menyertakan isi tag yang dipindai atau catatan pembelian. Penyedia penyimpanan cloud atau penerima yang Anda pilih dapat menerima isinya. Hapus file ekspor secara terpisah dari lokasi penyimpanannya.</p>
+
+      <h3>Pembelian Google Play</h3>
+      <p>Pada versi yang mengaktifkan Google Play Billing, Pro Lifetime tersedia sebagai pembelian satu kali yang opsional. Google Play menangani proses dan detail pembayaran. Aplikasi memproses informasi produk dan pembelian, termasuk status dan token pembelian, untuk memverifikasi pembelian, mengonfirmasi penerimaannya kepada Google Play, dan memulihkan akses. Aplikasi menyimpan status akses dan catatan konfirmasi di penyimpanan privat aplikasi. Menghapus penyimpanan aplikasi atau menghapus instalasi akan menghapus catatan tersebut dari perangkat. Google Play dapat memproses informasi akun, pembelian, dan perangkat untuk menjalankan dan mengamankan layanan pembayaran serta menyimpan catatan transaksinya sendiri. Aplikasi tidak menerima detail kartu pembayaran Anda. <a href="https://policies.google.com/privacy?hl=id">Kebijakan Privasi Google</a></p>
+
+      <h3>Situs kebijakan dan kontak</h3>
+      <p>GitHub Pages menayangkan kebijakan ini dan dapat memproses informasi permintaan halaman. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Pernyataan Privasi GitHub</a></p>
+      <p>Untuk pertanyaan privasi, hubungi History Rahmat Codelabs di <a href="mailto:nrahmatd@gmail.com">nrahmatd@gmail.com</a>. Kami menggunakan informasi yang Anda kirim untuk menanggapi permintaan Anda.</p>
+    </section>
+  </main>
+</body>
+</html>
