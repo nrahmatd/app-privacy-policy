@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How GPS Diagnostics Advanced handles local app data, development access, and Google Play purchases.">
+  <title>GPS Diagnostics Advanced Privacy Policy | History Rahmat Codelabs</title>
+  <link rel="canonical" href="https://nrahmatd.github.io/app-privacy-policy/gps-diagnostics-advanced/">
+  <link rel="stylesheet" href="../assets/home.css">
+  <style>
+    .policy { width: min(100% - 2rem, 48rem); margin: 1rem auto 3rem; }
+    .policy article { margin-top: 1rem; padding: clamp(1.25rem, 4vw, 2.5rem); background: var(--surface, white); border: 1px solid var(--line, #dbe3ed); border-radius: 1rem; }
+    .policy h1 { font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.1; }
+    .policy h2 { margin-bottom: .55rem; font-size: 1.5rem; }
+    .policy h3 { margin: 1.6rem 0 .35rem; }
+    .policy p { margin: .45rem 0; line-height: 1.7; }
+    .policy-meta { color: var(--muted, #526477); }
+    .policy-nav { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1rem 0; }
+  </style>
+</head>
+<body>
+  <header class="site-header wrap"><a class="brand" href="../">History Rahmat Codelabs</a></header>
+  <main class="policy">
+    <h1>GPS Diagnostics Advanced Privacy Policy</h1>
+    <p class="policy-meta">History Rahmat Codelabs · <code>com.codelabs.gpsdiagnostics</code></p>
+    <nav class="policy-nav" aria-label="Policy language">
+      <a href="#english" lang="en">English</a><a href="#indonesia" lang="id">Bahasa Indonesia</a>
+    </nav>
+    <article id="english" lang="en" aria-labelledby="en-title">
+      <h2 id="en-title">Privacy Policy</h2>
+      <p class="policy-meta">Effective <time datetime="2026-12-08">December 8, 2026</time></p>
+      <p>This policy explains how History Rahmat Codelabs handles data in GPS Diagnostics Advanced, including its development builds.</p>
+      <h3>Current app functionality and location</h3>
+      <p>The current development version contains the app interface, Google Play Billing integration and a debug access menu. GPS measurements, satellite observation, recording, saved observation history and CSV/GPX export are not connected yet. This version does not request location permission, read your coordinates, record a route or upload location data. We will update this policy before introducing functionality that changes these data practices.</p>
+      <p>The app has no advertising SDK, analytics SDK, mandatory app account or AI model download. Its Free interface does not require a purchase or an app account.</p>
+      <h3>Google Play purchases</h3>
+      <p>When Billing is configured and purchases are enabled, Google Play handles the Pro Lifetime payment. The app queries product details for the localized price and uses purchase information, including product IDs, purchase tokens, package binding and signed purchase evidence, to verify ownership and acknowledge purchases through the Codelabs Android Platform SDK. Callbacks alone do not grant access.</p>
+      <p>The app stores its verified access snapshot and hashed acknowledgment records in private Android app storage. Failed purchase queries preserve previously verified cached access; a successful ownership check can update or revoke access. Restore queries Google Play again. Payment card and Google account details are handled by Google Play, not collected directly by the app developer. Google may process transaction, device and service diagnostics under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+      <h3>Debug development access</h3>
+      <p>The debug app uses the separate package <code>com.codelabs.gpsdiagnostics.debug</code>. Its Development menu can store a local test access setting without making a purchase. This setting does not change your Google Play ownership and is not part of the production app. You can reset it in Settings → Development.</p>
+      <h3>Storage, retention and deletion</h3>
+      <p>Local access data stays in private app storage until replaced during reconciliation or removed when you clear Android app storage or uninstall the relevant app. Android cloud backup is disabled for this data. There is no developer-operated account or location database to delete in this version. Google Play retains purchase records separately; deleting local data does not cancel or erase a Google Play transaction.</p>
+      <h3>Privacy contact</h3>
+      <p>Contact History Rahmat Codelabs at <a href="mailto:nrahmatd@gmail.com">nrahmatd@gmail.com</a> for privacy questions. If you email us, we use your address and message to respond and retain correspondence only as long as needed to resolve your request and meet applicable obligations.</p>
+    </article>
+    <article id="indonesia" lang="id" aria-labelledby="id-title">
+      <h2 id="id-title">Kebijakan Privasi</h2>
+      <p class="policy-meta">Berlaku mulai <time datetime="2026-12-08">8 Desember 2026</time></p>
+      <p>Kebijakan ini menjelaskan penanganan data oleh History Rahmat Codelabs dalam GPS Diagnostics Advanced, termasuk build pengembangan.</p>
+      <h3>Fungsi aplikasi saat ini dan lokasi</h3>
+      <p>Versi pengembangan saat ini berisi antarmuka aplikasi, integrasi Google Play Billing, dan menu akses debug. Pengukuran GPS, pengamatan satelit, perekaman, riwayat pengamatan, serta ekspor CSV/GPX belum terhubung. Versi ini tidak meminta izin lokasi, membaca koordinat Anda, merekam rute, atau mengunggah data lokasi. Kebijakan ini akan diperbarui sebelum tersedia fungsi yang mengubah penanganan data tersebut.</p>
+      <p>Aplikasi tidak menyertakan SDK iklan, SDK analitik, akun aplikasi wajib, atau unduhan model AI. Antarmuka Gratis tidak memerlukan pembelian atau akun aplikasi.</p>
+      <h3>Pembelian Google Play</h3>
+      <p>Saat Billing dikonfigurasi dan pembelian diaktifkan, Google Play menangani pembayaran Pro Lifetime. Aplikasi meminta detail produk untuk harga lokal serta menggunakan informasi pembelian, termasuk ID produk, token pembelian, pengikatan paket, dan bukti pembelian bertanda tangan, untuk memverifikasi kepemilikan dan mengonfirmasi pembelian melalui Codelabs Android Platform SDK. Callback saja tidak memberikan akses.</p>
+      <p>Aplikasi menyimpan snapshot akses terverifikasi dan hash catatan konfirmasi di penyimpanan privat Android. Kegagalan pemeriksaan pembelian mempertahankan akses terverifikasi yang sudah tersimpan; pemeriksaan kepemilikan yang berhasil dapat memperbarui atau mencabut akses. Pemulihan pembelian meminta pemeriksaan ulang ke Google Play. Detail kartu pembayaran dan akun Google ditangani Google Play, bukan dikumpulkan langsung oleh pengembang aplikasi. Google dapat memproses data transaksi, perangkat, dan diagnostik layanan berdasarkan <a href="https://policies.google.com/privacy?hl=id">Kebijakan Privasi Google</a>.</p>
+      <h3>Akses pengembangan debug</h3>
+      <p>Aplikasi debug memakai paket terpisah <code>com.codelabs.gpsdiagnostics.debug</code>. Menu Pengembangan dapat menyimpan pengaturan akses pengujian lokal tanpa pembelian. Pengaturan ini tidak mengubah kepemilikan di Google Play dan bukan bagian dari aplikasi produksi. Anda dapat meresetnya melalui Pengaturan → Pengembangan.</p>
+      <h3>Penyimpanan, retensi, dan penghapusan</h3>
+      <p>Data akses lokal disimpan secara privat sampai diganti saat rekonsiliasi, dihapus melalui pengaturan penyimpanan Android, atau dihapus saat aplikasi terkait dicopot. Pencadangan cloud Android dinonaktifkan untuk data ini. Versi ini tidak memiliki akun atau basis data lokasi yang dikelola pengembang. Google Play menyimpan catatan pembelian secara terpisah; menghapus data lokal tidak membatalkan atau menghapus transaksi Google Play.</p>
+      <h3>Kontak privasi</h3>
+      <p>Hubungi History Rahmat Codelabs melalui <a href="mailto:nrahmatd@gmail.com">nrahmatd@gmail.com</a> untuk pertanyaan privasi. Jika Anda mengirim email, alamat dan pesan Anda digunakan untuk merespons. Korespondensi disimpan selama diperlukan untuk menyelesaikan permintaan dan memenuhi kewajiban yang berlaku.</p>
+    </article>
+  </main>
+</body>
+</html>
