@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>USB Inspector Advanced Privacy Policy | Kebijakan Privasi</title>
+  <meta name="description" content="How USB Inspector Advanced handles USB observations, serial recordings, local history, exports and Google Play purchases.">
+  <link rel="canonical" href="https://nrahmatd.github.io/app-privacy-policy/usb-inspector-advanced/">
+  <style>
+    :root{color-scheme:light dark;--bg:#f3f6fa;--card:#fff;--ink:#162333;--muted:#526477;--link:#6847a3;--line:#8294a6;--hero:#ece4f9}
+    @media(prefers-color-scheme:dark){:root{--bg:#101820;--card:#19242f;--ink:#eaf1f9;--muted:#b3c4d5;--link:#d9c5ff;--line:#6b8296;--hero:#39285c}}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+    main{width:min(100% - 2rem,48rem);margin:clamp(1rem,5vw,3rem) auto}header,section{padding:clamp(1.125rem,4vw,2.25rem);border:1px solid var(--line);border-radius:1rem}
+    header{background:var(--hero)}section{background:var(--card);margin-top:1rem}h1,h2,h3{line-height:1.25}h1{font-size:clamp(1.8rem,5vw,2.7rem);margin:0}h2{margin:0}h3{margin:1.7rem 0 .5rem;font-size:1.15rem}
+    p{margin:.6rem 0 0}a{color:var(--link);text-underline-offset:.16em}a:focus-visible{outline:2px solid currentColor;outline-offset:4px}nav{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:1rem}nav a{display:inline-flex;align-items:center;min-height:48px}.date{color:var(--muted)}
+  </style>
+</head>
+<body><main>
+  <header>
+    <h1>USB Inspector Advanced Privacy Policy</h1>
+    <p>History Rahmat Codelabs · <code>com.codelabs.usbinspector</code></p>
+    <nav aria-label="Policy language and navigation"><a href="#english" lang="en">English</a><a href="#indonesia" lang="id">Bahasa Indonesia</a><a href="../">All app policies</a></nav>
+  </header>
+  <section id="english" aria-labelledby="heading-en" tabindex="-1">
+    <h2 id="heading-en">Privacy policy</h2>
+    <p class="date">Last updated <time datetime="2026-12-09">December 9, 2026</time></p>
+    <h3>USB inspection and serial communication</h3>
+    <p>When you start an inspection, the app processes Android USB-host capability, attached-device vendor and product IDs, available product labels, interfaces, endpoints, permission status and observation times on your device. Pro descriptor inspection reads the selected peripheral's raw descriptors after Android grants USB access. For a supported serial adapter, the app processes bytes you explicitly send or receive during a connection. Compatibility depends on the phone, adapter and peripheral. The app does not measure voltage, charging power or cable speed.</p>
+    <p>Core USB inspection and the USB-host check work without an app account or purchase. There are no ads or automatic uploads of USB observations or serial content to the developer. The app does not add a separate analytics SDK. USB results and live terminal content stay in memory until you choose to save or export them, or the app process ends.</p>
+    <h3>Device access and recording limits</h3>
+    <p>Android USB permission is requested for the peripheral you select. Permission alone does not start a serial connection or send data. Raw transmission requires your confirmation. The app closes a serial connection when the device is detached, permission or access is lost, the app leaves the foreground, or the 30-minute connection limit is reached. Each transmission is limited to 1,024 bytes. A recording requires your explicit action, can be paused or stopped, and stops after five minutes. Terminal and recording buffers each retain at most 65,536 characters.</p>
+    <h3>Local history, retention and deletion</h3>
+    <p>After you review and save an observation or recording, the app keeps its title, timestamp, type, local record ID and reviewed content in Android app-private storage. History holds up to 20 entries, each limited to 65,536 characters. Entries older than 30 days are removed when history is opened or saved; saving past the count limit removes the oldest entries. Appearance preferences and purchase-access records are stored privately as well. Android backup is disabled for the app.</p>
+    <p>You can delete an individual saved entry or clear local history from History. A stopped in-memory recording can be discarded separately. Clearing app storage or uninstalling removes app-local data. Deleting local data does not remove files you exported elsewhere or Google's transaction records. An unreadable or unsupported history format is preserved rather than silently overwritten; you can explicitly clear that local history.</p>
+    <h3>Review and export</h3>
+    <p>The app presents an editable review before saving or exporting. It redacts recognized named text secrets where possible. Arbitrary binary or hexadecimal data may still contain private information; review and remove it yourself. Export writes a text file only to the location you choose in Android's document picker. A cloud storage provider or recipient you select may receive that file. Manage exported copies at that destination; a failed export can leave a partial file there.</p>
+    <h3>Google Play purchases</h3>
+    <p>Where configured and enabled, Pro Lifetime is an optional one-time purchase through Google Play. Google handles payment and purchase history; the app does not receive payment-card details. The Codelabs Billing SDK receives product offers and purchase information, including status and token, to verify, acknowledge and restore access. The app privately stores the SDK's access grant and acknowledgment fingerprints. Raw purchase tokens and payment details are not included in history exports. Google processes its purchase and service data under the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
+    <p>When billing is initialized, Google Play Billing can process service diagnostics about API success or failure and connection problems to improve its reliability, as described in Google's <a href="https://developer.android.com/google/play/billing/release-notes">Billing library documentation</a>. This app does not pass USB observations or serial content into its billing integration.</p>
+    <h3>Policy website and contact</h3>
+    <p>This policy is hosted on GitHub Pages. GitHub processes website connection information under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">General Privacy Statement</a>. For privacy questions or a request about data handled by the developer, contact History Rahmat Codelabs at <a href="mailto:nrahmatd@gmail.com">nrahmatd@gmail.com</a>. Changes to these practices will be reflected here with an updated date.</p>
+  </section>
+  <section id="indonesia" lang="id" aria-labelledby="heading-id" tabindex="-1">
+    <h2 id="heading-id">Kebijakan privasi</h2>
+    <p class="date">Terakhir diperbarui <time datetime="2026-12-09">9 Desember 2026</time></p>
+    <h3>Pemeriksaan USB dan komunikasi serial</h3>
+    <p>Saat Anda memulai pemeriksaan, aplikasi memproses kemampuan USB host Android, ID vendor dan produk perangkat terhubung, label produk yang tersedia, antarmuka, endpoint, status izin, serta waktu pengamatan di perangkat Anda. Pemeriksaan descriptor Pro membaca descriptor mentah periferal terpilih setelah Android memberikan akses USB. Untuk adaptor serial yang didukung, aplikasi memproses byte yang secara eksplisit Anda kirim atau terima selama koneksi. Kompatibilitas tergantung ponsel, adaptor, dan periferal. Aplikasi tidak mengukur tegangan, daya pengisian, atau kecepatan kabel.</p>
+    <p>Pemeriksaan USB dasar dan USB host dapat digunakan tanpa akun aplikasi atau pembelian. Tidak ada iklan atau unggahan otomatis pengamatan USB maupun konten serial kepada pengembang. Aplikasi tidak menambahkan SDK analitik terpisah. Hasil USB dan isi terminal berada dalam memori sampai Anda memilih menyimpan atau mengekspornya, atau proses aplikasi berakhir.</p>
+    <h3>Akses perangkat dan batas rekaman</h3>
+    <p>Izin USB Android diminta untuk periferal yang Anda pilih. Izin tersebut tidak otomatis memulai koneksi serial atau mengirim data. Pengiriman mentah memerlukan konfirmasi Anda. Aplikasi menutup koneksi serial saat perangkat dilepas, izin atau akses hilang, aplikasi meninggalkan latar depan, atau batas koneksi 30 menit tercapai. Setiap pengiriman dibatasi 1.024 byte. Rekaman dimulai atas tindakan Anda, dapat dijeda atau dihentikan, dan berhenti setelah lima menit. Buffer terminal dan rekaman masing-masing menyimpan maksimal 65.536 karakter.</p>
+    <h3>Riwayat lokal, masa simpan, dan penghapusan</h3>
+    <p>Setelah Anda meninjau dan menyimpan pengamatan atau rekaman, aplikasi menyimpan judul, waktu, jenis, ID rekaman lokal, dan konten yang telah ditinjau dalam penyimpanan privat aplikasi Android. Riwayat memuat maksimal 20 entri, masing-masing 65.536 karakter. Entri lebih dari 30 hari dihapus saat riwayat dibuka atau disimpan; jika batas jumlah terlampaui, entri paling lama dihapus. Preferensi tampilan dan catatan akses pembelian juga disimpan secara privat. Pencadangan Android dinonaktifkan untuk aplikasi.</p>
+    <p>Anda dapat menghapus satu entri atau mengosongkan riwayat melalui Riwayat. Rekaman dalam memori yang telah dihentikan dapat dibuang secara terpisah. Menghapus penyimpanan aplikasi atau mencopot aplikasi menghapus data lokalnya. Penghapusan lokal tidak menghapus file yang diekspor atau catatan transaksi Google. Format riwayat yang rusak atau tidak didukung dipertahankan, bukan ditimpa diam-diam; Anda dapat memilih menghapus riwayat lokal tersebut secara eksplisit.</p>
+    <h3>Peninjauan dan ekspor</h3>
+    <p>Aplikasi menyediakan tinjauan yang dapat diedit sebelum penyimpanan atau ekspor. Rahasia teks bernama disamarkan jika dikenali. Data biner atau heksadesimal masih dapat memuat informasi pribadi; tinjau dan hapus sendiri informasi tersebut. Ekspor menulis file teks hanya ke lokasi yang Anda pilih melalui pemilih dokumen Android. Penyedia cloud atau penerima pilihan Anda dapat menerima file tersebut. Kelola salinan ekspor di tujuannya; ekspor yang gagal dapat meninggalkan file sebagian di sana.</p>
+    <h3>Pembelian Google Play</h3>
+    <p>Pada versi yang dikonfigurasi dan diaktifkan, Pro Lifetime merupakan pembelian satu kali yang opsional melalui Google Play. Google menangani pembayaran dan riwayat transaksi; aplikasi tidak menerima detail kartu pembayaran. Codelabs Billing SDK menerima penawaran produk dan informasi pembelian, termasuk status dan token, untuk memverifikasi, mengonfirmasi, serta memulihkan akses. Aplikasi menyimpan status akses SDK dan sidik digital konfirmasi secara privat. Token pembelian mentah dan detail pembayaran tidak dimasukkan dalam ekspor riwayat. Google memproses data pembelian dan layanannya sesuai <a href="https://policies.google.com/privacy?hl=id">Kebijakan Privasi Google</a>.</p>
+    <p>Saat billing diinisialisasi, Google Play Billing dapat memproses diagnostik layanan tentang keberhasilan atau kegagalan API dan masalah koneksi untuk meningkatkan keandalannya, sebagaimana dijelaskan dalam <a href="https://developer.android.com/google/play/billing/release-notes">dokumentasi pustaka Billing Google</a>. Aplikasi ini tidak meneruskan pengamatan USB atau isi serial ke integrasi billing.</p>
+    <h3>Situs kebijakan dan kontak</h3>
+    <p>Kebijakan ini dihosting oleh GitHub Pages. GitHub memproses informasi koneksi situs sesuai <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Pernyataan Privasi Umum GitHub</a>. Untuk pertanyaan privasi atau permintaan tentang data yang ditangani pengembang, hubungi History Rahmat Codelabs di <a href="mailto:nrahmatd@gmail.com">nrahmatd@gmail.com</a>. Perubahan praktik akan dicantumkan di sini dengan tanggal pembaruan.</p>
+  </section>
+</main></body></html>
