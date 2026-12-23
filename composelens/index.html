@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="How ComposeLens handles APK inspection data, report exports, and Google Play purchases.">
+  <meta name="description" content="How ComposeLens handles APK inspection data, report exports, Firebase Analytics usage events, and Google Play purchases.">
   <link rel="canonical" href="https://nrahmatd.github.io/app-privacy-policy/composelens/">
   <title>ComposeLens Privacy Policy | Kebijakan Privasi</title>
   <style>
@@ -79,16 +79,21 @@
 
     <section id="english" aria-labelledby="heading-en" tabindex="-1">
       <h2 id="heading-en">Privacy policy</h2>
-      <p class="date">Effective <time datetime="2026-12-07">December 7, 2026</time></p>
+      <p class="date">Effective <time datetime="2026-12-23">December 23, 2026</time></p>
 
       <h3>App and APK inspection</h3>
-      <p>ComposeLens reads package information for launcher apps Android makes visible in your current profile and reads APK files you select through Android’s file picker. It processes app names, package names, versions, declared permissions, file metadata and detection evidence such as library signatures on your device. Inspection reads APK contents without installing or executing the selected code. Core inspection works offline and requires no ComposeLens account. ComposeLens keeps this information on your device and does not use it for advertising or analytics.</p>
+      <p>ComposeLens reads package information for launcher apps Android makes visible in your current profile and reads APK files you select through Android’s file picker. It processes app names, package names, versions, declared permissions, file metadata and detection evidence such as library signatures on your device. Inspection reads APK contents without installing or executing the selected code. Core inspection works offline and requires no ComposeLens account. ComposeLens keeps this information on your device and does not use it for advertising or analytics. The app usage events described under Usage analytics do not include it.</p>
 
       <h3>Storage and deletion</h3>
       <p>ComposeLens keeps the latest completed inventory scan and your preferences in Android’s app-private storage. A new completed scan replaces the previous snapshot. The app removes temporary copies of selected APKs after inspection and excludes the inspection database from Android backup and device transfer. If you enable version history, it keeps up to five records per package and 300 total. Turning version history off deletes those history records. <strong>Settings → Clear inspection data</strong> removes the saved scan and history. Exported files remain where you saved them and can be deleted from that location.</p>
 
       <h3>Report exports</h3>
       <p>When you export a JSON or CSV report, ComposeLens writes it to the destination you choose in Android’s file picker. You can include package identifiers, which are hidden by default. If you choose a cloud destination or share a report, the provider or recipient you choose can receive its contents.</p>
+
+      <h3>Usage analytics</h3>
+      <p>Versions with Firebase Analytics, a Google service, send app usage events to Google. Analytics is on by default. These events cover screen names; the start and result of scans and deep scans; the results of APK imports and report exports, including the export format and whether package identifiers were included; whether a scan includes system apps; paywall views and purchase button taps; theme and language changes; clearing of inspection data; and whether Pro is active. Google Analytics also collects an app instance ID, device and operating system information, coarse location, and standard events such as first open, sessions, app updates and, where Google Play is linked, in-app purchases.</p>
+      <p>These events never include package names, app names, app versions, library identifiers, APK paths, signatures, inventory counts or raw error messages.</p>
+      <p>To opt out, turn off <strong>Settings → Share usage analytics</strong>. This stops further collection. It does not delete data already sent. Google handles that data under the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
 
       <h3>Google Play purchases</h3>
       <p>In versions with Google Play Billing enabled, ComposeLens Pro Lifetime is an optional one-time purchase. Google Play handles checkout, payment details and purchase history. ComposeLens receives product and purchase information, including the purchase token and status, to activate, acknowledge and restore Pro access. It stores Pro access and acknowledgement records in private on-device storage. Clearing app storage or uninstalling removes those local records. Google Play keeps its own purchase records under the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
@@ -99,16 +104,21 @@
 
     <section id="indonesia" lang="id" aria-labelledby="heading-id" tabindex="-1">
       <h2 id="heading-id">Kebijakan privasi</h2>
-      <p class="date">Berlaku sejak <time datetime="2026-12-07">7 Desember 2026</time></p>
+      <p class="date">Berlaku sejak <time datetime="2026-12-23">23 Desember 2026</time></p>
 
       <h3>Pemeriksaan aplikasi dan APK</h3>
-      <p>ComposeLens membaca informasi paket untuk aplikasi yang terlihat di peluncur Android pada profil aktif Anda. Anda juga dapat memilih berkas APK lewat pemilih berkas Android. Nama aplikasi, nama paket, versi, izin yang dideklarasikan, metadata berkas, dan bukti deteksi seperti penanda pustaka diproses di perangkat Anda. Pemeriksaan membaca isi APK tanpa memasang atau menjalankan kode yang dipilih. Pemeriksaan inti berjalan secara offline dan tidak memerlukan akun ComposeLens. ComposeLens menyimpan informasi ini di perangkat dan tidak menggunakannya untuk iklan atau analitik.</p>
+      <p>ComposeLens membaca informasi paket untuk aplikasi yang terlihat di peluncur Android pada profil aktif Anda. Anda juga dapat memilih berkas APK lewat pemilih berkas Android. Nama aplikasi, nama paket, versi, izin yang dideklarasikan, metadata berkas, dan bukti deteksi seperti penanda pustaka diproses di perangkat Anda. Pemeriksaan membaca isi APK tanpa memasang atau menjalankan kode yang dipilih. Pemeriksaan inti berjalan secara offline dan tidak memerlukan akun ComposeLens. ComposeLens menyimpan informasi ini di perangkat dan tidak menggunakannya untuk iklan atau analitik. Peristiwa penggunaan yang dijelaskan pada bagian Analitik penggunaan tidak memuat informasi tersebut.</p>
 
       <h3>Penyimpanan dan penghapusan</h3>
       <p>ComposeLens menyimpan pemindaian inventaris terakhir yang selesai dan preferensi Anda di penyimpanan privat aplikasi Android. Pemindaian baru yang selesai menggantikan hasil sebelumnya. Aplikasi menghapus salinan sementara APK setelah pemeriksaan dan mengecualikan basis data pemeriksaan dari pencadangan Android dan transfer antarperangkat. Jika riwayat versi diaktifkan, aplikasi menyimpan hingga lima catatan per paket dan 300 catatan secara keseluruhan. Menonaktifkan riwayat versi menghapus catatan tersebut. <strong>Setelan → Hapus data pemeriksaan</strong> menghapus hasil dan riwayat yang tersimpan. Berkas ekspor dapat dihapus dari lokasi tempat Anda menyimpannya.</p>
 
       <h3>Ekspor laporan</h3>
       <p>Saat Anda mengekspor laporan JSON atau CSV, ComposeLens menulis berkas ke lokasi yang Anda pilih di pemilih berkas Android. Anda dapat menyertakan pengenal paket, yang secara bawaan disembunyikan. Jika Anda memilih penyimpanan cloud atau membagikan laporan, penyedia atau penerima pilihan Anda dapat menerima isi laporan.</p>
+
+      <h3>Analitik penggunaan</h3>
+      <p>Versi dengan Firebase Analytics, layanan dari Google, mengirim peristiwa penggunaan aplikasi ke Google. Analitik aktif secara bawaan. Peristiwa tersebut mencakup nama layar; awal dan hasil pemindaian serta pemindaian mendalam; hasil impor APK dan ekspor laporan, termasuk format ekspor dan apakah pengenal paket disertakan; apakah pemindaian mencakup aplikasi sistem; tampilan halaman pembelian dan ketukan tombol beli; perubahan tema dan bahasa; penghapusan data pemeriksaan; dan status Pro. Google Analytics juga mengumpulkan ID instans aplikasi, informasi perangkat dan sistem operasi, perkiraan lokasi, serta peristiwa standar seperti pembukaan pertama, sesi, pembaruan aplikasi, dan, jika Google Play ditautkan, pembelian dalam aplikasi.</p>
+      <p>Peristiwa ini tidak pernah memuat nama paket, nama aplikasi, versi aplikasi, pengenal pustaka, lokasi berkas APK, tanda tangan, jumlah inventaris, atau pesan kesalahan mentah.</p>
+      <p>Untuk berhenti berpartisipasi, matikan <strong>Setelan → Bagikan analitik penggunaan</strong>. Pengumpulan selanjutnya akan berhenti. Data yang sudah terkirim tidak terhapus. Google mengelola data tersebut sesuai <a href="https://policies.google.com/privacy?hl=id">Kebijakan Privasi Google</a>.</p>
 
       <h3>Pembelian Google Play</h3>
       <p>Pada versi yang mengaktifkan Google Play Billing, ComposeLens Pro Lifetime tersedia sebagai pembelian opsional satu kali. Google Play menangani pembayaran, detail pembayaran, dan riwayat pembelian. ComposeLens menerima informasi produk dan pembelian, termasuk token dan status pembelian, untuk mengaktifkan, mengonfirmasi, dan memulihkan akses Pro. Catatan akses Pro dan konfirmasi disimpan secara privat di perangkat. Menghapus penyimpanan aplikasi atau mencopot pemasangan menghapus catatan lokal tersebut. Google Play menyimpan catatan pembeliannya sendiri sesuai <a href="https://policies.google.com/privacy?hl=id">Kebijakan Privasi Google</a>.</p>
